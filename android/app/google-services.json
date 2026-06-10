@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42029964337",
+    "project_id": "resepkos-d31dd",
+    "storage_bucket": "resepkos-d31dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42029964337:android:8ca254a7aa10bbed470910",
+        "android_client_info": {
+          "package_name": "com.example.resepkos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYe0EH7d_pEZnWekYSNvf0IHPjxviVxKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
